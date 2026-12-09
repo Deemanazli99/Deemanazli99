@@ -3,7 +3,7 @@
 [ LinkedIn ](https://www.linkedin.com/in/dima-al-nazli-8a5148391/)
 
 
-[ Email](dimanazli99@gmail.com)
+[Email](mailto:dimanazli99@gmail.com)
 
 ## About Me
 
