@@ -1,4 +1,4 @@
-<img width="100%" alt="Dima Al-Nazli - Data Analyst" src="![Uploading 1a94578c-d958-493b-9781-5539a73476a1.png…]()" />
+<img width="100%" alt="Dima Al-Nazli - Data Analyst" src="https://github.com/Deemanazli99/Deemanazli99/blob/main/1a94578c-d958-493b-9781-5539a73476a1.png" />
 
 
 ## About Me
