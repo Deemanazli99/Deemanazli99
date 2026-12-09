@@ -1,6 +1,8 @@
 <img width="100%" alt="Dima Al-Nazli - Data Analyst" src="https://github.com/Deemanazli99/Deemanazli99/blob/main/1a94578c-d958-493b-9781-5539a73476a1.png" />
 
 [ LinkedIn ](https://www.linkedin.com/in/dima-al-nazli-8a5148391/)
+
+
 [ Email](dimanazli99@gmail.com)
 
 ## About Me
