@@ -1,4 +1,4 @@
-<img width="100%" alt="Dima Al-Nazli - Data Analyst" src="https://github.com/Deemanazli99/Deemanazli99/blob/main/1a94578c-d958-493b-9781-5539a73476a1.png" />
+<img width="100%" alt="Dima Al-Nazli - Data Analyst" src="https://github.com/Deemanazli99/Deemanazli99/blob/main/Neon%20Purple%20Data%20Analyst%20Banner.png" />
 
 <a href="mailto:dimanazli99@gmail.com">Email</a>
 &nbsp;&nbsp;&nbsp;
