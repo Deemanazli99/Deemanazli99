@@ -1,4 +1,6 @@
-![Dima Al-Nazli | Data Analyst](./a_wide_sleek_modern_dark_themed_professional_ban.png)
+<img width="945" height="522" alt="__results___1_0" src="![Uploading 1a94578c-d958-493b-9781-5539a73476a1.png…]()
+" />
+
 
 ## About Me
 
