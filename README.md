@@ -1,5 +1,4 @@
-<img width="945" height="522" alt="__results___1_0" src="https://chatgpt.com/s/m_6b197b5ea2348191a56fee4e617b8e82
-" />
+![Dima Al-Nazli | Data Analyst](./a_wide_sleek_modern_dark_themed_professional_ban.png)
 
 
 ## About Me
