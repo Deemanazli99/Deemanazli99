@@ -1,9 +1,11 @@
 <img width="100%" alt="Dima Al-Nazli - Data Analyst" src="https://github.com/Deemanazli99/Deemanazli99/blob/main/1a94578c-d958-493b-9781-5539a73476a1.png" />
 
-[ LinkedIn ](https://www.linkedin.com/in/dima-al-nazli-8a5148391/)
+<a href="mailto:dimanazli99@gmail.com">Email</a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/dima-al-nazli-8a5148391/">LinkedIn</a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/YOUR-USERNAME">GitHub</a>
 
-
-[Email](mailto:dimanazli99@gmail.com)
 
 ## About Me
 
