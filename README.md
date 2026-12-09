@@ -1,4 +1,4 @@
-<img width="945" height="522" alt="__results___1_0" src="![Uploading 1a94578c-d958-493b-9781-5539a73476a1.png…]()
+<img width="945" height="522" alt="__results___1_0" src="https://chatgpt.com/s/m_6b197b5ea2348191a56fee4e617b8e82
 " />
 
 
