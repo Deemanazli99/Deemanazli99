@@ -1,3 +1,4 @@
+<img src="./banner.png" width="100%" alt="Dima Al-Nazli - Data Analyst">
 ![Dima Al-Nazli | Data Analyst](./a_wide_sleek_modern_dark_themed_professional_ban.png)
 
 
