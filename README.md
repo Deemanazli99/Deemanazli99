@@ -4,7 +4,7 @@
 &nbsp;&nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/dima-al-nazli-8a5148391/">LinkedIn</a>
 &nbsp;&nbsp;&nbsp;
-<a href="https://github.com/YOUR-USERNAME">GitHub</a>
+<a href="https://deemanazli99.github.io/Dima-Portfolio/">Portfolio</a>
 
 
 ## About Me
