@@ -17,14 +17,10 @@ I'm continuously developing my analytical and technical skills through hands-on 
 
 ## Technical Skills
 
-- **Programming & Query Languages:**
-  Python, SQL
-- **Data Analysis:**
-  Pandas, NumPy, Data Cleaning, Exploratory Data Analysis (EDA)
-- **Data Visualization:**
-  Power BI, Matplotlib, Seaborn, Microsoft Excel
-- **Databases & Tools:**
-  SQLite, Jupyter Notebook, Kaggle, Git, GitHub
+- **Programming & Web Technologies:** Python, SQL, HTML, CSS
+- **Data Analysis & Statistical Tools:** Pandas, NumPy, SPSS, Data Cleaning, Data Manipulation, Exploratory Data Analysis (EDA), Statistical Analysis
+- **Databases & Platforms:** PostgreSQL, SQLite, Jupyter Notebook, Kaggle, GitHub
+- **Data Visualization & Reporting:** Microsoft Excel, Power BI, Matplotlib, Seaborn
 
 ## Featured Projects
 
@@ -34,7 +30,6 @@ An exploratory analysis of Netflix's content catalog, examining content distribu
 
 **Tools:** Python, Pandas, Matplotlib
 
-[View Repository](https://github.com/Deemanazli99/netflix-content-analysis)
 
 
 ### 2. [Students' Mental Health Analysis](https://github.com/Deemanazli99/analyzing-students-mental-health)
@@ -43,16 +38,13 @@ An analysis of mental health indicators among international students, exploring 
 
 **Tools:** Python, SQL (SQLite), Pandas, Matplotlib, Seaborn.
 
-[View Repository](https://github.com/Deemanazli99/analyzing-students-mental-health)
-
 
 
 ### 3. [Motorcycle Parts Wholesale Revenue](https://github.com/Deemanazli99/analyzing-motorcycle-parts-sales)
 
 An analysis of wholesale revenue across product lines, months, and warehouses, using SQL to calculate net revenue and examine business performance.
 
-**Tools:** SQL (SQLite), Power BI, Python, Pandas, NumPy, Matplotlib, Seaborn.
+**Tools:** SQL (SQLite), Python, Pandas, NumPy, Matplotlib, Seaborn.
 
-[View Repository](https://github.com/Deemanazli99/analyzing-motorcycle-parts-sales)
 
 
